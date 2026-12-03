@@ -15,6 +15,7 @@ This is a community-compiled list of useful resources for robotics (with a focus
 | Articulated Robotics | [Blog](https://articulatedrobotics.xyz/) \| [YouTube](https://www.youtube.com/c/ArticulatedRobotics) \| [Forum](https://discourse.articulatedrobotics.xyz/) | ROS 2 Tutorials *(Disclaimer - this is me!)* |
 | The Robotics Back-End | [Homepage](https://roboticsbackend.com/) | ROS, ROS 2, and general robotics |
 | Automatic Addison | [Homepage](https://automaticaddison.com/) | ROS 2 and general robotics |
+| BotsTest | [Homepage](https://botstest.com/) \| [ROS 2 roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) | Written project guide for nodes, launch configuration, testing, and handover |
 | The Construct | [Homepage](https://www.theconstructsim.com/) | ROS, ROS 2, and general robotics |
 | Linobot robot | [Homepage](https://linorobot.org/) | ROS |
 | Soft Illusion | [YouTube](https://www.youtube.com/@coolrobotics/) | |
